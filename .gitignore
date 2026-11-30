@@ -14,6 +14,10 @@
 test_models/*
 !test_models/Man1.blend
 
+# Mesma regra para a cópia dentro de Addon Results -- os modelos de
+# teste não vão para o repositório, nem o Man1.
+Addon Results/test_models/
+
 
 #
 # Backups automáticos do Blender (.blend1, .blend2, ...).
